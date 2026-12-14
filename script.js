@@ -63,5 +63,5 @@ document.getElementById('eventPassForm').addEventListener('submit', function(e) 
 
 // Redirect to scanner page
 document.getElementById('goToScannerBtn').onclick = function() {
-    window.location.href = 'scan.html';
+    window.location.href = 'reader.html';
 };
